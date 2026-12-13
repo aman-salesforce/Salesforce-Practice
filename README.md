@@ -43,7 +43,7 @@ Here are common CLI commands that you'll use the most:
 - `sf alias <command>`: Manage org aliases
 - `sf config <command>`: Configure CLI settings
 
-## Use Agentforce Vibes to Build Lightning Apps
+## Use Agentforce Vibes to Build Lightning Apps ###
 
 Transform your ideas into custom Lightning apps that extend CRM workflows directly in Lightning Experience. Through natural conversations with Agentforce Vibes, implement custom objects and fields, complex business logic, and dynamic UI components. See [Build a Lightning App Using Agentforce Vibes](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/lexapp-overview.html).
 
@@ -56,3 +56,5 @@ Transform your ideas into custom Lightning apps that extend CRM workflows direct
 - [Salesforce CLI Plugin Development Guide](https://developer.salesforce.com/docs/platform/salesforce-cli-plugin/guide/conceptual-overview.html)
 - [Salesforce VS Code Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
 
+I am learning Salesforce Development with Git and GitHub.
+My Name is Aman Chauhan I want to become a salesforce Developer.
